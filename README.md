@@ -112,6 +112,7 @@
   - 原理的には可能 (In Japanese)
     - [link](https://yoheikikuta.github.io/)
   - Zenn (in Japanese)
+    - 20261128, Strands Decider の v1/v2 の仕組みと性能を理解する ([link](https://zenn.dev/aws_japan/articles/2026-11-27-strands-decider-v2))
     - 20260823, Amazon Bedrock における日本語ウェブ検索機能の検証 ([link](https://zenn.dev/aws_japan/articles/2026-08-19-websearch-in-aws))
     - 20260601, Amazon Bedrock 経由で使える LLM の日本語ベンチマーク性能 ([link](https://zenn.dev/aws_japan/articles/2026-06-01-bedrock-japanese-eval))
     - 20251219, マルチモーダルなデータに対応した Bedrock Knowledge Bases の紹介 ([link](https://zenn.dev/aws_japan/articles/2025-12-19-multimodal-bedrock-knowledge-bases))
